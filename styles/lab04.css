@@ -18,6 +18,11 @@ description: CSS styles for lab04.html
     color: #2F4F4F;
 }
 
+div {
+    border-left: 2px ridge lightsteelblue;
+    padding-left: 1em;
+}
+
 /* Element selector */
 h1 {
     color: purple;
